@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+   /* Couleurs principales */
+    --blanc-casse: #F2F2F2;
+    --gold-clair: #C5A059;
+    --gold-fonce: #A3730C;
+    --bleu-fonce: #101A23;
+    --noir: #0A0A0A;
+    --marron-clair: #4B2009;
+    --marron-fonce: #322611;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+#monCanva {
+    background: var(--bleu-fonce);
+    display: block;
+    margin: 0 auto;
+}
